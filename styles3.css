@@ -1,0 +1,36 @@
+body {
+    font-size: 24px;
+}
+.green {
+    color: green(86, 209, 42);
+}
+.red {
+    color: red(195, 25, 59);
+}
+.blue {
+    color: blue(51, 15, 196);
+}
+li.green {
+    color: green(27, 179, 55);
+}
+li.red {
+    color: red(205, 23, 65);
+}
+li.blue {
+    color: blue(44, 30, 170);
+}
+ul ol li.red {
+    color: red(214, 23, 67);
+}
+ul ol li.green {
+    color: green(106, 212, 31);
+}
+ul ol li.blue {
+    color: blue(28, 198, 224);
+}
+p.italic {
+    font-style: italic;
+}
+p.bold {
+    font-weight: bold;
+}
